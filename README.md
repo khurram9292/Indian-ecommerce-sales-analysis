@@ -1,7 +1,7 @@
 # Indian E-Commerce Sales Analysis
 
-![Dashboard Page 1](dashboard-page1.png)
-![Dashboard Page 2](dashboard-page2.png)
+![Dashboard Page 1](Sales_Dashboard.png)
+![Dashboard Page 2](Customer_Analysis.png)
 
 ## Overview
 End-to-end analysis of 250,000 Indian e-commerce orders from 40,000 customers. Python was used for cleaning, merging and KPI calculation; Power BI was used for the two-page interactive dashboard. Every headline KPI was matched between Python and Power BI before publishing.
@@ -32,7 +32,7 @@ Python (Pandas, Matplotlib, Seaborn) · Power BI (DAX, star-schema relationships
 
 ## Project files
 - `Indian_Ecommerce_data.ipynb` — cleaning, merging, KPI analysis and charts
-- `dashboard-page1.png` / `dashboard-page2.png` — Power BI dashboard
+- `Sales_Dashboard.png` / `Customer_Analysis.png` - Power BI dashboard
 
 
 Dataset source: Kaggle — Indian E-Commerce Sales Analytics Dataset. Raw data not included due to size.
