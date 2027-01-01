@@ -33,6 +33,6 @@ Python (Pandas, Matplotlib, Seaborn) · Power BI (DAX, star-schema relationships
 ## Project files
 - `Indian_Ecommerce_data.ipynb` — cleaning, merging, KPI analysis and charts
 - `dashboard-page1.png` / `dashboard-page2.png` — Power BI dashboard
-- `indian-ecommerce-dashboard.pbix` — Power BI file
+
 
 Dataset source: Kaggle — Indian E-Commerce Sales Analytics Dataset. Raw data not included due to size.
